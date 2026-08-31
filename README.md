@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi 👋, I'm Fatih
 
-<!--
-**fatihalam/fatihalam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer interested in building useful web applications,
+backend systems, automation, and AI integrations.
 
-Here are some ideas to get you started:
+## 🚀 What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌐 Web Applications
+- ⚙️ Backend & API Development
+- 🤖 AI Integration
+- 🐳 Docker & Self-hosting
+- 🏠 Homelab
+- 🔐 Cybersecurity Enthusiast
+
+## 🛠 Tech Stack
+
+### Languages
+
+![JavaScript](https://img.shields.io/badge/JavaScript-000?logo=javascript)
+![TypeScript](https://img.shields.io/badge/TypeScript-000?logo=typescript)
+![PHP](https://img.shields.io/badge/PHP-000?logo=php)
+![Go](https://img.shields.io/badge/Go-000?logo=go)
+![Python](https://img.shields.io/badge/Python-000?logo=python)
+
+### Tools
+
+![Docker](https://img.shields.io/badge/Docker-000?logo=docker)
+![Linux](https://img.shields.io/badge/Linux-000?logo=linux)
+![Git](https://img.shields.io/badge/Git-000?logo=git)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000?logo=postgresql)
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=github_dark)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=github_dark)
